@@ -61,9 +61,11 @@ built; statement ingestion is manual entry rather than PDF parsing.
 
 ## Why I built it
 
-I spent eighteen years on the operations side of private capital — J.P. Morgan private equity fund
-accounting, nine full-cycle eFront FrontInvest implementations, and a $25B AUM operations modernization
-at Dragoneer across Investran, Arcesium and 73Strings. The recurring pattern: the numbers that matter
+I spent 18 years on the operations and technology side of private capital — private-equity fund
+accounting at J.P. Morgan and Credit Suisse, nine full-cycle eFront FrontInvest implementations as
+employee #9 in eFront's North America practice, ILPA reporting work at SEI, a technical project role at
+Goldman Sachs, and a $25B AUM operations-and-controls modernization at Dragoneer Investment Group across
+Investran, Arcesium and 73Strings (8 funds, 90+ SPVs). The recurring pattern: the numbers that matter
 most to an LP are the ones nobody independently recomputes.
 
 This is that recomputation, as software.
