@@ -93,7 +93,7 @@ export function App() {
           </span>
           <div>
             <div className="bname">Shadow Book</div>
-            <div className="btag">LP-side verification &middot; internal build v0.1</div>
+            <div className="btag">LP-side verification &middot; Look-Through Capital &middot; v0.1</div>
           </div>
         </div>
         <div className="head-right">
